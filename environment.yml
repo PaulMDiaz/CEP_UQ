@@ -1,0 +1,17 @@
+name: CEP_UQ
+channels:
+- jjhelmus
+- marufr
+- defaults
+- conda-forge
+dependencies:
+- python=2.7
+- cython
+- jupyter
+- numpy
+- scipy
+- pandas
+- matplotlib
+- glpk
+- pip
+- pyaml
